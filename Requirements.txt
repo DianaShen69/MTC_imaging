@@ -1,0 +1,45 @@
+Requirements
+============
+
+System and Language Versions
+----------------------------
+
+R:                4.4.2
+Python:           3.8.10
+
+Imaging and Radiomics
+---------------------
+
+ITK-SNAP:         4.0.0
+PyRadiomics:      3.1.0
+SimpleITK:        2.3.1
+scikit-learn:     1.3.2
+NumPy:            1.24.4
+SciPy:            1.10.1
+
+Genomic Analysis
+----------------
+
+BWA:              0.7.17
+VarScan2:         2.4.4
+
+Single-Cell and Spatial Transcriptomics
+---------------------------------------
+
+Cell Ranger:      9.0.0
+Space Ranger:     2.0.1
+Seurat:           4.1.0
+DoubletFinder:    2.0.3
+harmony:          1.0.0
+inferCNV:         1.8.1
+
+Statistical Analysis (R)
+------------------------
+
+survival:         3.8.3
+cmprsk:           2.2-12
+timeROC:          0.4
+rms:              8.1-1
+survminer:        0.5.0
+ggDCA:            1.2
+clusterProfiler:  4.14.6
